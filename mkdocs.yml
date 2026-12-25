@@ -1,2 +1,4 @@
 site_name: 西南交通大学学习资料库
 theme: readthedocs
+hooks:
+  - .github/scripts/download_links.py
